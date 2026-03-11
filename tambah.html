@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><head><title>Tambah Menu</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></head>
+<body>
+    <div class="container form-box">
+        <h2>🍰 MENU BARU</h2>
+        <form action="proses_tambah.php" method="POST">
+            <label>Nama Kue</label><input type="text" name="nama" required>
+            <label>Jenis</label><select name="kategori"><option>Tart</option><option>Roti</option><option>Pastry</option><option>Minuman</option></select>
+            <label>Harga (Rp)</label><input type="number" name="harga" id="inputHarga" onkeyup="hitungTotal()" required>
+            <label>Stok Awal</label><input type="number" name="stok" id="inputStok" onkeyup="hitungTotal()" required>
+            <p id="labelTotal" style="color:#2ecc71; font-weight:bold; font-size:13px; margin-bottom:10px;">Estimasi Aset: Rp 0</p>
+            <button type="submit"><i class="fa-solid fa-floppy-disk"></i> SIMPAN KE OVEN</button>
+            <a href="data_barang.php" class="btn" style="background:#ccc; margin-top:10px; width:100%; text-align:center; color:#555;">Batal</a>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body></html>

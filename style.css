@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Quicksand', sans-serif; }
+
+body { background: linear-gradient(135deg, #fff0f3 0%, #ffe4e9 100%); color: #5d4037; min-height: 100vh; }
+.container { width: 90%; max-width: 1000px; margin: 40px auto; background: white; padding: 40px; border-radius: 30px; box-shadow: 0 10px 40px rgba(255, 183, 178, 0.4); border: 5px solid #fff; }
+
+h2 { color: #ff6b81; text-align: center; font-weight: 700; margin-bottom: 20px; border-bottom: 3px dashed #ffccd5; display: inline-block; padding-bottom: 10px; }
+div[style*="text-align: center"] h2, center h2 { display: inline-block; }
+
+/* Form & Input */
+.form-box { max-width: 450px; margin: auto; padding: 30px; border-radius: 30px; }
+input, select { width: 100%; padding: 15px; margin: 10px 0 20px 0; border: 2px solid #ffccd5; border-radius: 20px; outline: none; transition: 0.3s; font-weight: 600; color: #5d4037; }
+input:focus, select:focus { border-color: #ff6b81; background: white; box-shadow: 0 0 10px rgba(255, 107, 129, 0.2); }
+label { font-weight: 700; color: #ff6b81; font-size: 14px; margin-left: 10px; }
+
+/* Tombol Keren */
+button, .btn { width: 100%; padding: 12px 20px; border: none; border-radius: 50px; font-weight: 700; cursor: pointer; transition: all 0.3s; display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; color: white; font-size: 14px; }
+button:hover, .btn:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 10px 20px rgba(255, 107, 129, 0.4); }
+button { background: #ff6b81; font-size: 16px; margin-top: 10px; }
+
+/* Warna Tombol */
+.btn-add { background: #a29bfe; width: auto; }
+.btn-edit { background: #fdcb6e; width: auto; color: white; }
+.btn-del { background: #ff7675; width: auto; }
+.btn-print { background: #ff9ff3; width: auto; color: white; }
+
+/* Tabel */
+table { width: 100%; border-collapse: collapse; margin-top: 20px; overflow: hidden; border-radius: 15px; }
+th { background: #ffeaa7; color: #d35400; padding: 15px; font-weight: 700; text-transform: uppercase; font-size: 13px; }
+td { padding: 15px; border-bottom: 2px solid #fff0f3; background: #fff; }
+tr:hover td { background: #fff5f7; }
+
+/* Print Mode */
+.area-cetak { display: none; }
+@media print { .btn, .form-box, input, button, #searchInput, .no-print { display: none !important; } .area-cetak { display: block !important; text-align: center; } table, th, td { border: 1px solid black; } body { background: white; } .container { box-shadow: none; border: none; } }

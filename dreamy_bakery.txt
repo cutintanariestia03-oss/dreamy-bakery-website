@@ -1,0 +1,33 @@
+==================================================
+           APLIKASI DREAMY BAKERY (POS)
+       Sistem Informasi Manajemen Toko Kue
+==================================================
+
+Nama         : Cut Intan Ariestia
+NIM          : 240170074
+Mata Kuliah  : Pemrograman Web A6
+
+--------------------------------------------------
+FUNGSI UTAMA APLIKASI:
+--------------------------------------------------
+1. LOGIN ADMIN (Aman dengan Session).
+2. MANAJEMEN STOK (CRUD Kue dengan foto/kategori).
+3. KASIR (Transaksi Penjualan & Hitung Total).
+4. INTEGRASI STOK (Stok berkurang otomatis saat terjual).
+5. LAPORAN (Rekap Riwayat Penjualan & Cetak Print).
+
+--------------------------------------------------
+CARA INSTALASI:
+--------------------------------------------------
+1. Ekstrak folder ini ke "C:/xampp/htdocs/bakery".
+2. Buka PHPMyAdmin, buat database baru: "db_bakery".
+3. Import file "db_bakery.sql" yang ada di folder ini.
+4. Buka browser: "localhost/bakery".
+
+--------------------------------------------------
+AKUN DEMO:
+--------------------------------------------------
+Username : admin
+Password : admin123
+
+Terima kasih! 🍰
